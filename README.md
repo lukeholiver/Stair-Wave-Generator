@@ -14,7 +14,7 @@ the $+5V$ and $-5V$ rails.
   <em>KiCAD Schematic</em>
 </p>
 
-📄 **Full report:** [Lab_Practical.pdf](./Lab_Practical.pdf)
+📄 **Full report:** [Lab_Practical.pdf](./Lab_Practical___Fall_2026.pdf)
 
 # Circuit Design
 
